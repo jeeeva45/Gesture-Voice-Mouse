@@ -26,6 +26,6 @@ def run_gesture():
     try:
         script_path = os.path.join(os.path.dirname(__file__), "gestureflow.py")
         subprocess.Popen([sys.executable, script_path])
-        return {"message": "Gesture control started successfully!"}
+        return {"message": "Gesture & voice control started successfully!"}
     except Exception as e:
         return {"message": f"Error in gesture: {str(e)}"}
